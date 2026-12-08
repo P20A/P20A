@@ -1,0 +1,276 @@
+{
+ "key": "c298f69f",
+ "stars": 3,
+ "contributions": 71,
+ "repos": 10,
+ "followers": 6,
+ "languages": [
+  [
+   "C#",
+   351149
+  ],
+  [
+   "Python",
+   330893
+  ],
+  [
+   "HTML",
+   215750
+  ],
+  [
+   "C",
+   89342
+  ],
+  [
+   "CSS",
+   68194
+  ],
+  [
+   "C++",
+   49579
+  ],
+  [
+   "JavaScript",
+   30293
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 5,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 8,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 4
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "CTR",
+   "url": "https://github.com/P20A/CTR",
+   "text": "CPU & GPU Temperature Reader: A mini desktop feature for reporting CPU & GPU temperature",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": [
+    "eps32",
+    "iot",
+    "python",
+    "tft-display",
+    "cplusplus",
+    "arduino-ide"
+   ]
+  },
+  {
+   "name": "ava-music",
+   "url": "https://github.com/P20A/ava-music",
+   "text": "song publishers template",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "MND",
+   "url": "https://github.com/P20A/MND",
+   "text": "meter number detector, model: YOLOv8",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "camputer-vision",
+    "image-processing",
+    "python-image-processing",
+    "yolo",
+    "yolov8"
+   ]
+  },
+  {
+   "name": "P20A",
+   "url": "https://github.com/P20A/P20A",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Selfie-Cam",
+   "url": "https://github.com/P20A/Selfie-Cam",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Game-Opener",
+   "url": "https://github.com/P20A/Game-Opener",
+   "text": "Small simulation of file explorer",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "file-explorer",
+    "json",
+    "python"
+   ]
+  },
+  {
+   "name": "Car-Control",
+   "url": "https://github.com/P20A/Car-Control",
+   "text": "Remote control toy car using ESP-WROOM-32 and L298N module, Coded with micropython",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "access-point",
+    "esp32",
+    "esp32-wroom-32",
+    "l298n-motor-driver",
+    "micropython",
+    "micropython-esp32"
+   ]
+  },
+  {
+   "name": "Light-Control",
+   "url": "https://github.com/P20A/Light-Control",
+   "text": "Controlling Lamps using ESP-WROOM-32 ,relay and local web page, Coded with micropython",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "access-point",
+    "esp32",
+    "micropython",
+    "relay",
+    "esp32-wroom-32",
+    "micropython-esp32"
+   ]
+  },
+  {
+   "name": "Csharp",
+   "url": "https://github.com/P20A/Csharp",
+   "text": "this repository is for the C# exercises and final project",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "exe",
+    "visual-studio",
+    "csharp",
+    "csharp-app"
+   ]
+  },
+  {
+   "name": "News-pews",
+   "url": "https://github.com/P20A/News-pews",
+   "text": "A responsive front-end for news websites",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "bootstrap",
+    "bootstrap5",
+    "html",
+    "html-css",
+    "html-css-javascript",
+    "html5",
+    "news-template",
+    "template"
+   ]
+  }
+ ]
+}
