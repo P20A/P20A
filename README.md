@@ -8,6 +8,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
+<a href="https://github.com/P20A/ava-music"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ava-music-dark.svg"><img src="assets/project-ava-music-light.svg" width="49%" alt="ava-music"></picture></a>&nbsp;<a href="https://github.com/P20A/CTR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ctr-dark.svg"><img src="assets/project-ctr-light.svg" width="49%" alt="CTR"></picture></a>
+
+<a href="https://github.com/P20A/MND"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mnd-dark.svg"><img src="assets/project-mnd-light.svg" width="49%" alt="MND"></picture></a>&nbsp;<a href="https://github.com/P20A/Csharp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-csharp-dark.svg"><img src="assets/project-csharp-light.svg" width="49%" alt="Csharp"></picture></a>
+
+<a href="https://github.com/P20A/News-pews"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-news-pews-dark.svg"><img src="assets/project-news-pews-light.svg" width="49%" alt="News-pews"></picture></a>&nbsp;<a href="https://github.com/P20A/Selfie-Cam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-selfie-cam-dark.svg"><img src="assets/project-selfie-cam-light.svg" width="49%" alt="Selfie-Cam"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
